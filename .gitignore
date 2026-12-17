@@ -1,0 +1,11 @@
+# KiCad: local history, locks, backups, caches, per-user view settings
+.history/
+*.lck
+_restore_backup*/
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+fp-info-cache
+*.kicad_prl
+*.bak
+*.bck
